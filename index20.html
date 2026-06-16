@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        body {
+            background-color: #f4f4f4;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #444;
+            display: flex;
+            justify-content: center;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            margin: 0 15px;
+            transition: background-color 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #555;
+        }
+
+        .container {
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .about, .services {
+            background-color: white;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h1, h2 {
+            color: #333;
+        }
+
+        .about img {
+            max-width: 100%;
+            border-radius: 8px;
+        }
+        .services {
+            display: flex;
+            justify-content: space-around;
+        }
+        .service-card {
+            background-color: #0077b6;
+            color: white;
+            padding: 20px;
+            width: 30%;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        .service-card h3 {
+            margin-top: 0;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+        .button {
+            background-color: #0077b6;
+            color: white;
+            padding: 15px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+        }
+        .button:hover {
+            background-color: #023e8a;
+        }
+    </style>
+    <header>
+        <h1>Welcome to My Advanced Web Page</h1>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+        <section class="about" id="about">
+            <h2>About Me</h2>
+            <img src="https://via.placeholder.com/1200x400" alt="About Me">
+            <p>Hello! I'm passionate about web development. I create engaging and dynamic websites using the latest technologies. My focus is on creating seamless user experiences and clean designs.</p>
+        </section>
+
+        <section class="services" id="services">
+            <h2>Services I Offer</h2>
+            <div class="service-card">
+                <h3>Web Development</h3>
+                <p>Creating responsive, dynamic, and modern websites that are tailored to your needs.</p>
+            </div>
+            <div class="service-card">
+                <h3>UI/UX Design</h3>
+                <p>Designing beautiful and user-friendly interfaces for a seamless user experience.</p>
+            </div>
+            <div class="service-card">
+                <h3>SEO Optimization</h3>
+                <p>Improving your website's visibility and ranking on search engines to reach more users.</p>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>If you're interested in working with me or have any questions, feel free to reach out!</p>
+            <a href="mailto:someone@example.com" class="button">Contact Me</a>
+        </section>
+    </div>
+
+    <footer>
+        &copy; 2025 My Advanced Website | All Rights Reserved
+    </footer>
+
+</body>
+</html>

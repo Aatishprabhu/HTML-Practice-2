@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+ <style>
+    .container
+    {
+        display: grid;
+        border: 1px solid gold;
+        grid-template-areas: "nav nav nav"
+                              " article article footer"                      
+    }
+    .item
+    {
+        boader: 1px soild black;
+    }
+    .nav
+    {
+        border: 1px soild gray;
+        height: 80px;
+        grid-area: nav;
+        display: flex;
+        margin: 0px;
+        justify-content:flex-end;
+        gap: 110px;
+    }
+    .about, .Subject, .contact
+        {
+            border: 1px solid blue;
+            padding: 20px;
+            margin: 10px;
+            border-radius: 5px;
+        }
+        .item2
+        {
+            display: grid;
+            
+            grid-area: footer;
+        }
+ </style>
+        
+<body>
+    <div class="container">
+        <div class="item nav">
+            <div class="about">About</div>
+            <div class="Subject">Subject</div>
+            <div class="contact">ContactUs</div>
+        </div>
+        <div> <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero nihil aperiam quae voluptatum consectetur quos? Eaque odit fugit molestiae nesciunt! Ipsum eligendi temporibus illum quaerat dolorum repudiandae, accusantium a quos.</p>
+               <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam expedita ipsam temporibus eum placeat amet, aliquid porro asperiores ex incidunt, necessitatibus rem praesentium iste molestiae suscipit adipisci accusantium cumque nisi.</p>
+             <p> Lorem ipsum dolor sit, amet consectetur adipisicing elit. Expedita quae repellat, eveniet culpa quasi nobis, pariatur accusamus quis itaque mollitia quam alias deleniti at ipsa suscipit illum soluta facere numquam? Omnis optio nihil quibusdam, maxime laudantium tenetur? Ad laboriosam, voluptas repellendus culpa quis consequuntur debitis, amet esse eos, quod doloribus.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet dolore quia id quibusdam quaerat commodi debitis totam. Corporis in enim debitis repudiandae dolorem adipisci sequi libero expedita, consectetur vel vitae ea consequuntur eius perspiciatis pariatur itaque at, error inventore nemo atque a sint, neque sed delectus! Doloremque totam, quas maxime tempore dolorem, ducimus enim debitis beatae accusantium, quidem nobis assumenda aliquam odio. Ipsa ipsum assumenda tenetur nihil veritatis voluptas cumque explicabo voluptate praesentium consectetur. Soluta obcaecati inventore consectetur magnam possimus doloribus, porro cum provident quasi dignissimos sapiente corporis officiis voluptatum minima at. Perferendis soluta eligendi obcaecati eos incidunt. Nobis delectus dignissimos iste voluptas maiores asperiores voluptatem commodi repellendus, amet culpa.</p>
+            </div>
+        <div class="item item2">
+        <img class="image" src="./favicon.jpeg" alt="" height="500px  " width="500px">
+        </div>
+    </div>
+    </body>
+</html>

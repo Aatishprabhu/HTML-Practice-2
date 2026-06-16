@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unique Profile Card</title>
+  
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #00c6ff, #0072ff);
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+      text-align: center;
+      width: 300px;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .profile-pic {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #0072ff;
+    }
+    h1 {
+      font-size: 24px;
+      margin: 15px 0 5px;
+      color: #0072ff;
+    }
+    p {
+      color: #555;
+    }
+    .btn {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #0072ff;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #005bb5;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="data:image/jpeg;base64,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"class="profile-pic" alt="Profile Picture">
+    <h1>Aatish Prabhu</h1>
+    <p>Full stack devolper </p>
+    <button class="btn">Follow Me</button>
+  </div>
+</body>
+</html>
